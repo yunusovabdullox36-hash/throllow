@@ -1,0 +1,90 @@
+{
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Kathleen Smith",
+      "company": "Fuel Company",
+      "avatar": "https://randomuser.me/api/portraits/women/44.jpg",
+      "text": "Leverage agile frameworks to provide a robust synopsis for strategy foster collaborative thinking to further the overall value proposition. Organically grow the holistic world view of disruptive innovation via workplace diversity and empowerment.",
+      "rating": 5
+    },
+    {
+      "id": 2,
+      "name": "John Martin",
+      "company": "Restoration Company",
+      "avatar": "https://randomuser.me/api/portraits/men/32.jpg",
+      "text": "Leverage agile frameworks to provide a robust synopsis for strategy foster collaborative thinking to further the overall value proposition. Organically grow the holistic world view of disruptive innovation via workplace diversity and empowerment.",
+      "rating": 5
+    },
+    {
+      "id": 3,
+      "name": "Sarah Johnson",
+      "company": "Tech Solutions",
+      "avatar": "https://randomuser.me/api/portraits/women/68.jpg",
+      "text": "Bring to the table win-win survival strategies to ensure proactive domination. At the end of the day, going forward, a new normal that has evolved from generation X is on the runway heading towards a streamlined cloud solution.",
+      "rating": 5
+    },
+    {
+      "id": 4,
+      "name": "Michael Davis",
+      "company": "Logistics Corp",
+      "avatar": "https://randomuser.me/api/portraits/men/75.jpg",
+      "text": "Capitalize on low hanging fruit to identify a ballpark value added activity to beta test. Override the digital divide with additional clickthroughs from DevOps. Nanotechnology immersion along the information highway will close the loop.",
+      "rating": 4
+    },
+    {
+      "id": 5,
+      "name": "Emily Chen",
+      "company": "Global Transport",
+      "avatar": "https://randomuser.me/api/portraits/women/90.jpg",
+      "text": "Podcasting operational change management inside of workflows to establish a framework. Taking seamless key performance indicators offline to maximise the long tail. Keeping your eye on the ball while performing a deep dive on the start-up mentality.",
+      "rating": 5
+    },
+    {
+      "id": 6,
+      "name": "Robert Williams",
+      "company": "Express Delivery",
+      "avatar": "https://randomuser.me/api/portraits/men/56.jpg",
+      "text": "Collaboratively administrate empowered markets via plug-and-play networks. Dynamically procrastinate B2C users after installed base benefits. Dramatically visualize customer directed convergence without revolutionary ROI.",
+      "rating": 4
+    }
+  ],
+   "team": [
+    {
+      "id": 1,
+      "name": "Jessca Arow",
+      "position": "Warehouse Head",
+      "avatar": "https://randomuser.me/api/portraits/women/44.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Kathleen Smith",
+      "position": "Transport Manager",
+      "avatar": "https://randomuser.me/api/portraits/men/32.jpg"  
+    },
+    {
+      "id": 3,
+      "name": "Rebecca Tylor",
+      "position": "Cargo Head",
+      "avatar": "https://randomuser.me/api/portraits/women/68.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Ria Jackson",
+      "position": "Operational Head",
+      "avatar": "https://randomuser.me/api/portraits/women/65.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Kane William",
+      "position": "Country Head",
+      "avatar": "https://randomuser.me/api/portraits/men/75.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Lisara Tylor",
+      "position": "Finance Manager",
+      "avatar": "https://randomuser.me/api/portraits/women/90.jpg"
+    }
+  ]
+}
