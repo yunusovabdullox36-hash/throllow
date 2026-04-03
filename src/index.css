@@ -1,0 +1,57 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+:root {
+  color: #0f172a;
+  background:
+    radial-gradient(circle at top, rgba(148, 163, 184, 0.16), transparent 36%),
+    linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+  font-family: Inter, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.site-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.btn {
+  @apply transition-all duration-200;
+}
+
+.btn:hover {
+  @apply transform hover:scale-105;
+}
+
+.card {
+  @apply transition-shadow duration-300;
+}
+
+.card:hover {
+  @apply shadow-xl;
+}
